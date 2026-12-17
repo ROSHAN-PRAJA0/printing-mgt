@@ -1,0 +1,51 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets (never commit real keys/DB URLs)
+.env
+.env.*
+!.env.example
+
+# Supabase local state & temp files
+supabase/.branches/
+supabase/.temp/
+
+# Database dumps, backups & local SQLite/data files
+*.sql.bak
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# Keys, certificates & credentials
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*service-account*.json
+*credentials*.json
+
+# Test artifacts, coverage & caches
+coverage/
+playwright-report/
+test-results/
+.npm-cache/
+.playwright-browsers/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
